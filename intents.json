@@ -1,0 +1,106 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hey",
+        "Hello",
+        "Good morning",
+        "Good evening",
+        "Is anyone there?"
+      ],
+      "responses": [
+        "Hello! Welcome to our company support.",
+        "Hi there! How can I assist you today?",
+        "Hey! What customization do you want in your project?"
+      ]
+    },
+    {
+      "tag": "project_help",
+      "patterns": [
+        "I need help with my project",
+        "I want customization in my project",
+        "Can you help with my project",
+        "I want to customize my project",
+        "Need support for my project"
+      ],
+      "responses": [
+        "Sure! Which project are you working on?",
+        "Okay, please tell me the project name.",
+        "No problem. What is the name of your project?"
+      ]
+    },
+    {
+      "tag": "project_name",
+      "patterns": [
+        "Project X",
+        "Project Y",
+        "Project Z",
+        "My project is X",
+        "Working on project Y"
+      ],
+      "responses": [
+        "Great. What type of customization do you want in this project?",
+        "Understood. Please tell me what customization you need.",
+        "Okay, what changes would you like to add?"
+      ]
+    },
+    {
+      "tag": "raise_ticket",
+      "patterns": [
+        "I want to add raise ticket section",
+        "Add ticket system",
+        "I need a support ticket feature",
+        "Add raise ticket module",
+        "I want ticket functionality in my project"
+      ],
+      "responses": [
+        "Sure! We can add a Raise Ticket section to your project.",
+        "Your request for a ticket system has been noted.",
+        "Our development team can implement a Raise Ticket feature."
+      ]
+    },
+    {
+      "tag": "confirmation",
+      "patterns": [
+        "Okay",
+        "Sounds good",
+        "Yes please",
+        "That would be great"
+      ],
+      "responses": [
+        "Perfect. Our team will start working on the customization.",
+        "Your customization request has been recorded.",
+        "Great! We will update you once the changes are completed."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thank's a lot"
+      ],
+      "responses": [
+        "Happy to help!",
+        "Any time!",
+        "Glad I could assist you."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye"
+      ],
+      "responses": [
+        "Thank you for contacting us.",
+        "Have a great day!",
+        "Bye! Feel free to reach out again."
+      ]
+    }
+  ]
+}
